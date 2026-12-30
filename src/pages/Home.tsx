@@ -489,12 +489,12 @@ const Home = () => {
             <div className="flex gap-2 font-['Barlow_Condensed'] text-[28px] leading-none font-extrabold text-white uppercase min-[400px]:text-[34px]">
               <span className="block overflow-hidden pb-[0.08em]">
                 <span data-intro-word className="block">
-                  Adebanjo
+                Coach
                 </span>
               </span>
               <span className="block overflow-hidden pb-[0.08em]">
                 <span data-intro-word className="block text-[#C1FA32]">
-                  Fitness
+                  Rufus
                 </span>
               </span>
             </div>
