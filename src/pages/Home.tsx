@@ -1169,7 +1169,7 @@ const Home = () => {
 
                 <div className="flex flex-col gap-1.5">
                   <h1 className="m-0 font-['Barlow_Condensed'] text-[22.4px] font-extrabold uppercase leading-none tracking-[0.56px] text-white">
-                    Adebanjo <span className="text-[#C1FA32]">Fitness</span>
+                    Coach<span className="text-[#C1FA32]">Rufus</span>
                   </h1>
 
                   <p className="m-0 font-['DM_Sans'] text-[14px] font-semibold leading-tight text-[#BFC2B8]">
