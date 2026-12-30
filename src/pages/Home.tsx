@@ -1186,7 +1186,7 @@ const Home = () => {
 
             <div
               data-reveal
-              className="flex w-full flex-col p-5 mt-6 md:m-0 md:p-0"
+              className="flex w-full flex-col p-5 mt-4 md:m-0 md:p-0"
             >
               <h1 className="m-0 w-full text-left font-['Barlow_Condensed'] text-[24px] font-extrabold leading-none text-white uppercase">
                 get in touch
